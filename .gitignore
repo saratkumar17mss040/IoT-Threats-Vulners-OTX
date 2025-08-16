@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pyo
+*.pyd
+*.log
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual env
+.venv/
+venv/
+ENV/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# XSOAR artifacts
+Packs/*/.pack-ignore
+Packs/*/*/.pack-ignore
+Packs/*/ReleaseNotes/
+Packs/*/TestPlaybooks/output/
+Packs/*/Scripts/*/test_data/
+Packs/*/Integrations/*/test_data/

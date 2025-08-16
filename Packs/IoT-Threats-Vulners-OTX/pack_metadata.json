@@ -1,0 +1,26 @@
+{
+    "name": "IoT Threats - Vulners & OTX",
+    "description": "Detect and enrich IoT device vulnerabilities using Vulners (CVEs) and OTX (threat intel). Includes integrations, automation scripts, and playbooks for detection and remediation.",
+    "support": "community",
+    "author": "",
+    "url": "",
+    "currentVersion": "0.1.0",
+    "created": "2025-08-16T00:00:00Z",
+    "categories": [
+        "Network Security",
+        "Vulnerability Management",
+        "Threat Intelligence"
+    ],
+    "tags": [
+        "IoT",
+        "CVE",
+        "OTX",
+        "Vulners"
+    ],
+    "useCases": [
+        "IoT Exposure Detection",
+        "IoT Remediation"
+    ],
+    "certification": false,
+    "hidden": false
+}
