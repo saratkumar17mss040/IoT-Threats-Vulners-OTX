@@ -1,5 +1,5 @@
 {
-    "name": "IoT Threats - Vulners & OTX",
+    "name": "IoT-Threats-Vulners-OTX",
     "description": "Detect and enrich IoT device vulnerabilities using Vulners (CVEs) and OTX (threat intel). Includes integrations, automation scripts, and playbooks for detection and remediation.",
     "support": "community",
     "currentVersion": "0.1.0",
